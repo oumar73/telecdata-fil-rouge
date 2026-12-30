@@ -1,0 +1,45 @@
+=== 1. Volume ===
+Lignes du fichier : 5040
+Abonnés distincts : 5000
+Lignes en double  : 40
+
+=== 2. Résiliation ===
+Taux global : 24.14 %
+
+=== 3. Offres ===
+Pass Jour : 1265 abonnés, résiliation 29.64 %
+Pass Semaine : 1288 abonnés, résiliation 28.49 %
+Illimix Mois : 931 abonnés, résiliation 29.86 %
+Forfait Essentiel : 658 abonnés, résiliation 12.31 %
+Forfait Confort : 634 abonnés, résiliation 12.93 %
+Forfait Pro : 224 abonnés, résiliation 10.71 %
+Résiliation prépayé : 29.28 %
+Résiliation forfait : 12.34 %
+
+=== 4. Régions ===
+'Conakry' : 1964
+'Nzérékoré' : 528
+'Kindia' : 519
+'Kankan' : 475
+'Boké' : 390
+'Labé' : 372
+'Mamou' : 311
+'Faranah' : 212
+'' : 73
+'conakry' : 36
+'CONAKRY' : 25
+'Boke' : 24
+'kankan' : 22
+'Conakry ' : 22
+'Conakri' : 21
+'Labe' : 17
+'Nzerekore' : 16
+"N'Zérékoré" : 13
+
+=== 5. Âge ===
+Âges manquants : 249
+Âges aberrants : 20
+Âge moyen (valides) : 33.9 ans
+
+=== 6. Revenu d'abonnement ===
+Prix mensuel moyen (actifs) : 57,665 GNF
